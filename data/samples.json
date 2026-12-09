@@ -1,0 +1,26 @@
+[
+  {
+    "id": "clear-assignments",
+    "label": "Clear assignments",
+    "notes": "Maya will send the launch timeline to the team by Friday. Leo agreed to share the revised onboarding mockups before Tuesday's sync.",
+    "expected": [
+      { "task": "Send the launch timeline to the team", "owner": "Maya", "due_date": "Friday", "kind": "commitment", "source_quote": "Maya will send the launch timeline to the team by Friday." },
+      { "task": "Share the revised onboarding mockups", "owner": "Leo", "due_date": "Tuesday's sync", "kind": "commitment", "source_quote": "Leo agreed to share the revised onboarding mockups before Tuesday's sync." }
+    ]
+  },
+  {
+    "id": "missing-details",
+    "label": "Missing owner and date",
+    "notes": "We agreed to update the onboarding guide. Someone should check the help center links. No owner or deadline was assigned for either item.",
+    "expected": [
+      { "task": "Update the onboarding guide", "owner": null, "due_date": null, "kind": "commitment", "source_quote": "We agreed to update the onboarding guide." },
+      { "task": "Check the help center links", "owner": null, "due_date": null, "kind": "suggestion", "source_quote": "Someone should check the help center links." }
+    ]
+  },
+  {
+    "id": "discussion-only",
+    "label": "Ambiguous and non-action discussion",
+    "notes": "We discussed whether a dark mode might be useful someday. There was no decision or follow-up. A new dashboard could be interesting, but nobody proposed an owner or next step. The team liked the current chart colors.",
+    "expected": []
+  }
+]
